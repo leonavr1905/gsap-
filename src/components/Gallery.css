@@ -1,0 +1,36 @@
+.gallery {
+  overflow: hidden;
+  background: #e0eafc;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+.gallery-track {
+  display: flex;
+  width: 400vw;
+  height: 100vh;
+}
+.gallery-panel {
+  flex: 0 0 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  box-sizing: border-box;
+  opacity: 0.7;
+  transform: scale(0.95);
+  transition: opacity 0.3s, transform 0.3s;
+}
+.gallery-panel.active {
+  opacity: 1;
+  transform: scale(1.05);
+}
+.img-placeholder {
+  width: 220px;
+  height: 140px;
+  background: #fff;
+  border-radius: 10px;
+  margin: 1.5rem 0;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}

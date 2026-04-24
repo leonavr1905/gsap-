@@ -1,0 +1,36 @@
+.hero {
+  background: linear-gradient(120deg, #a1c4fd 0%, #c2e9fb 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-content {
+  text-align: center;
+}
+.hero-title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  opacity: 0;
+}
+.hero-subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  opacity: 0;
+}
+.hero-boxes {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+.box {
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  opacity: 0;
+}
+.box1 { background: #ffb347; }
+.box2 { background: #47e6ff; }
+.box3 { background: #b347ff; }

@@ -1,0 +1,31 @@
+.cta {
+  background: linear-gradient(120deg, #f7971e 0%, #ffd200 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cta-content {
+  text-align: center;
+}
+.cta-title {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  opacity: 0;
+}
+.cta-btn {
+  padding: 1rem 2.5rem;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background: #fff;
+  color: #f7971e;
+  font-weight: bold;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: background 0.2s;
+}
+.cta-btn:hover {
+  background: #ffe082;
+}
